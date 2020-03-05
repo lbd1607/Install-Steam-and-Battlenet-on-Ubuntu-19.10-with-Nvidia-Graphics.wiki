@@ -26,7 +26,7 @@
 1. Select the Settings icon next to **Runners**.
 1. Near the bottom of the window, install **Wine** (if necessary) and **Wine Steam** for Windows games.
 1. Lutris may prompt you to install some libraries needed for Steam. Install the libraries.
-1. After Wine and Wine Steam are installed, press the Refresh button to view all installed runners.
+1. Press the Refresh button to view all installed runners.
 1. Close the **Runners** window.
 1. For each runner, select the Configure icon. Switch on **DXVK** and **D9VK**, then press **Save**.<br>*Note:* Unless absolutely necessary, do not switch on **Enable Esync**. This setting is known to cause players to be banned in multiplayer mode.
 
@@ -59,7 +59,7 @@
 
 ## Troubleshooting
 
-* **Jumping screen, blurriness**: Increase your refresh rate. In Ubuntu, go to Settings  > Devices > Displays and set the Refresh Rate to a higher value.
+* **Jumping screen, blurriness**: Increase your refresh rate. In Ubuntu, go to **Settings  > Devices > Displays** and set the **Refresh Rate** to a higher value.
 * **Battlenet installs and runs with Wine Windows Program Loader, but it won’t run from Lutris and games won’t launch**: The issue is likely video drivers. Try uninstalling and reinstalling video drivers, then restart your system.
 
 ## Resources
