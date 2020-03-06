@@ -8,11 +8,13 @@
 1. Reboot your system: <pre><code>reboot</pre></code>
 
 ## Install Wine and Dependencies
-1. Configure the Wine key: <pre><code>wget -nc https://dl.winehq.org/wine-builds/winehq.key</pre></code>
-1. Add the Wine repo to your system: <pre><code>sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ eoan main'sudo apt-key add winehq.key</pre></code>
+1. Get the Wine key: <pre><code>wget -nc https://dl.winehq.org/wine-builds/winehq.key</pre></code>
+1. Add the key to your system: <pre><code>sudo apt-key add winehq.key</pre></code>
+1. Add the Wine repo to your system: <pre><code>sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ eoan main'</pre></code>
 1. Update your system: <pre><code>sudo apt-get update</pre></code>
 1. Install the latest stable version of Wine: <pre><code>sudo apt-get install --install-recommends wine-stable</pre></code>
-1. If you receive this error: “Packages have unmet dependencies”, execute following command:<pre><code>sudo apt-get install --install-recommends winehq-stable wine-stable wine-stable-i386 wine-stable-amd64</pre></code>
+1. Check your Wine version: <pre><code>wine --version</pre></code>
+1. If you receive a message that says you don't have Wine installed or a “Packages have unmet dependencies” error, execute following command:<pre><code>sudo apt-get install --install-recommends winehq-stable wine-stable wine-stable-i386 wine-stable-amd64</pre></code>
 1. Install requisite libraries: <pre><code>sudo apt-get install libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libxml2:i386 libasound2-plugins:i386 libsdl2-2.0-0:i386 libfreetype6:i386 libdbus-1-3:i386 libsqlite3-0:i386</pre></code>
 1. Open the Wine configuration tool to initialize the C drive and adjust settings as needed: <pre><code>winecfg</pre></code>
 
