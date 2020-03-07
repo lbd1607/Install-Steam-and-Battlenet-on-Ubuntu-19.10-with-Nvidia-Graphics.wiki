@@ -61,8 +61,20 @@
 
 ## Troubleshooting
 
-* **Jumping screen, blurriness**: Increase your refresh rate. In Ubuntu, go to **Settings  > Devices > Displays** and set the **Refresh Rate** to a higher value.
-* **Battlenet installs and runs with Wine Windows Program Loader, but it won’t run from Lutris and games won’t launch**: The issue is likely video drivers. Try uninstalling and reinstalling video drivers, then restart your system.
+**Jumping screen, blurriness**: Increase your refresh rate. In Ubuntu, go to **Settings  > Devices > Displays** and set the **Refresh Rate** to a higher value.
+
+**Battlenet installs and runs with Wine Windows Program Loader, but it won’t run from Lutris and games won’t launch**: The issue is likely video drivers. Try uninstalling and reinstalling video drivers, then restart your system. Refer to "Fix an Nvidia Driver Conflict".
+
+### Fix an Nvidia Driver Conflict
+
+1. Remove the ppa: <pre><code>sudo apt-add-repository -r ppa:graphics-drivers/ppa</pre></code>
+1. Add the ppa: <pre><code>sudo apt-add-repository ppa:graphics-drivers/ppa</pre></code>
+1. Install a lower driver: <pre><code>sudo apt install nvidia-driver-435</pre></code>
+1. Update the system: <pre><code>sudo apt update</pre></code>
+1. Reboot the system: <pre><code>reboot</pre></code>
+1. Install the newest Nvidia packages: <pre><code>sudo apt install libnvidia-gl-440 libnvidia-gl-440:i386</pre></code>
+1. Update the machine: <pre><code>sudo apt update</pre></code>
+1. Ensure that your system has the correct drivers: <pre><code>nvidia-smi</pre></code>
 
 ## Resources
 Instructions for installing video drivers for common distros/versions: https://github.com/lutris/lutris/wiki/Installing-drivers 
